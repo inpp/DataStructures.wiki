@@ -21,6 +21,7 @@ M번 수행한 경우 (MlgN) (일반적인 덧셈의 경우 O(M+MN) )
 
 
 메모리 (배열의 크기)
+
 트리는 2^k가 N을 넘는 최소한의 k를 구한다.
 int h = (int)ceil(log2(n));
 int tree_size = (1 << (h+1));
