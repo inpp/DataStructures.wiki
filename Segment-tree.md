@@ -29,9 +29,6 @@ int tree_size = (1 << (h+1));
 
 이 과정이 귀찮으면 N*4로 사용하여도 된다.
 
-
-
-
-
+![](http://cfile23.uf.tistory.com/image/256DB33B58BF06FB1DAC74)
 
 
