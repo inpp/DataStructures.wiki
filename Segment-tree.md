@@ -37,15 +37,15 @@ N=12인 경우 위와 같은 트리가 만들어지게 된다.
 **세그먼트 트리 만들기**
 1. 초기화
 
-template Tree[tree_size]
-tempalte arr[N]
-template init(Node, left, right){
-if left==right
- Tree[Node]=arr[left]
+`template Tree[tree_size]`
+`tempalte arr[N]`
+`template init(Node, left, right){`
+`if left==right`
+ `Tree[Node]=arr[left]`
 
- mid = (left+right)/2
+ `mid = (left+right)/2`
 
-return Tree[Node]=init(Node, left, mid)+init(Node, mid+1, right)
-}
+`return Tree[Node]=init(Node, left, mid)+init(Node, mid+1, right)`
+`}`
 
 
