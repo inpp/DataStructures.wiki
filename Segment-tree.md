@@ -41,7 +41,7 @@ N=12인 경우 위와 같은 트리가 만들어지게 된다.
 
 `tempalte arr[N]`
 
- `template init(Node, left, right){`
+ `template init(Node, left, right){
 
     if left==right
 
@@ -52,5 +52,5 @@ N=12인 경우 위와 같은 트리가 만들어지게 된다.
 
     return Tree[Node]=init(Node, left, mid)+init(Node, mid+1, right)
 
-`}`
+}`
 
