@@ -31,4 +31,4 @@ int tree_size = (1 << (h+1));
 
 ![](http://cfile23.uf.tistory.com/image/256DB33B58BF06FB1DAC74)
 
-
+N=12인 경우 위와 같은 트리가 만들어지게 된다.
