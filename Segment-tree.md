@@ -53,3 +53,21 @@ N=12인 경우 위와 같은 트리가 만들어지게 된다.
 
      `return Tree[Node]=init(Node, left, mid)+init(Node, mid+1, right)`
  `}`
+
+
+
+2. 수정
+void update(int node, int left, int end, int index, template diff)
+{
+    if (left>index || right < index)
+        return;
+    
+    Tree[node] += diff;
+ 
+    if(left != right)
+    {
+        int mid = (start + end) / 2;
+        update(node * 2, left, mid, index, diff);
+        update(node * 2 + 1, mid + 1, right, index, diff);
+    }
+ 
